@@ -167,10 +167,6 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/--------------------------------------C0C0C0?style=flat-square&labelColor=090909" alt="Divider" />
-</p>
-
-<p align="center">
   Thank you for your guidance, patience, and encouragement.
   You taught me more than lessons from a classroom — you taught me
   to think independently, stay curious, and never stop aiming higher.
@@ -203,9 +199,10 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 <div align="center">
 
-  <img src="./assets/Gemini_Generated_Image_ckev56ckev56ckev.png"
-       alt="IRTIZAH07 profile logo"
-       width="150" />
+ <img src="./assets/Gemini_Generated_Image_ckev56ckev56ckev.png"
+     alt="IRTIZAH07 profile logo"
+     width="150"
+     style="border-radius: 50%; border: 1px solid #C0C0C0; padding: 5px;" />
 
   <br>
 
