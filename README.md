@@ -1,6 +1,10 @@
 <div align="center">
 
+<img src="assets/banner.jpg" alt="IRTIZAH07 silver and black profile banner" width="100%"/>
+
 # IRTIZAH07
+
+<img src="assets/logo.jpg" alt="IRTIZAH07 profile logo" width="150"/>
 
 **STUDENT / DEVELOPER**
 
