@@ -124,11 +124,20 @@ Every project I build carries a part of what you gave me. I am proud to be your 
 
 ## ◼ Find me
 
+
 <div align="center">
-<img src="assets/Gemini_Generated_Image_ckev56ckev56ckev.png" alt="IRTIZAH07 profile logo" width="150"/>
-  <br>
-[![Instagram](https://img.shields.io/badge/Instagram-%40irtizah.4-C0C0C0?style=for-the-badge&logo=instagram&logoColor=black&labelColor=090909)](https://instagram.com/irtizah.4)
-[![Email](https://img.shields.io/badge/Email-irtizah713%40gmail.com-C0C0C0?style=for-the-badge&logo=gmail&logoColor=black&labelColor=090909)](mailto:irtizah713@gmail.com)
+
+  <img src="./assets/Gemini_Generated_Image_ckev56ckev56ckev.png"
+       alt="IRTIZAH07 profile logo"
+       width="150" />
+
+  <br><br>
+
+  [![Instagram](https://img.shields.io/badge/Instagram-%40irtizah.4-C0C0C0?style=for-the-badge&logo=instagram&logoColor=black&labelColor=090909)](https://instagram.com/irtizah.4)
+
+  [![Email](https://img.shields.io/badge/Email-irtizah713%40gmail.com-C0C0C0?style=for-the-badge&logo=gmail&logoColor=black&labelColor=090909)](mailto:irtizah713@gmail.com)
+
+</div>
 
 <br />
 
