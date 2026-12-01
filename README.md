@@ -139,27 +139,62 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 </div>
 
-## ◼ A note of gratitude
 
-<div align="center">
+<h2 align="center">◈ A NOTE OF GRATITUDE</h2>
 
-<img src="https://img.shields.io/badge/WITH_GRATITUDE-SHEIKH_UMAR_SIR-C0C0C0?style=for-the-badge&labelColor=090909" alt="With gratitude — Sheikh Umar Sir" />
-
-<br /><br />
-
-*Behind every line of code I write, there is a lesson someone patiently taught me.*
-
-### Sheikh Umar Sir
-
-Thank you for your guidance, your patience, and for believing in me when I was still just a student with an idea.
-
-You didn't only teach me what to learn — you taught me how to think, how to keep going, and how to aim higher than I thought I could.
-
-Every project I build carries a part of what you gave me. I am proud to be your student, and I will always be grateful.
+<p align="center">
+  <img src="https://img.shields.io/badge/DEDICATED_WITH_RESPECT-AND_GRATITUDE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Dedicated with respect and gratitude" />
+</p>
 
 <br />
 
-**— Irtizah**
+<p align="center">
+  <em>"Behind every achievement is a lesson, a mentor, and someone who believed in the potential to grow."</em>
+</p>
+
+<br />
+
+<p align="center">
+  <sub>MY TEACHER · MY INSPIRATION</sub>
+</p>
+
+<h1 align="center">
+  <strong>
+    <span style="font-family: Georgia, 'Times New Roman', serif; letter-spacing: 2px;">
+      SHEIKH UMAR SIR
+    </span>
+  </strong>
+</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━-C0C0C0?style=flat-square&labelColor=090909" alt="Divider" />
+</p>
+
+<p align="center">
+  Thank you for your guidance, patience, and encouragement.
+  You taught me more than lessons from a classroom — you taught me
+  to think independently, stay curious, and never stop aiming higher.
+</p>
+
+<p align="center">
+  Your teachings have shaped the way I approach learning,
+  challenges, and the ideas I turn into reality.
+  Every step forward carries a lesson I learned from you.
+</p>
+
+<p align="center">
+  <strong>Grateful to be your student. Proud to carry your lessons forward.</strong>
+</p>
+
+<br />
+
+<p align="center">
+  <em>With deepest respect and gratitude,</em>
+  <br />
+  <strong>— Irtizah</strong>
+</p>
+
+<br />
 
 </div>
 
