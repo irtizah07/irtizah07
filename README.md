@@ -8,49 +8,90 @@
 
 **STUDENT / DEVELOPER**
 
-*Building useful things. Learning one commit at a time.*
-
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-%40irtizah.4-C0C0C0?style=for-the-badge&logo=instagram&logoColor=black&labelColor=090909)](https://instagram.com/irtizah.4)
-[![Email](https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-C0C0C0?style=for-the-badge&logo=gmail&logoColor=black&labelColor=090909)](mailto:irtizah713@gmail.com)
+*Driven by curiosity. Defined by progress. Building one project at a time. 
+STUDENT · DEVELOPER · ASPIRING NETWORK ENGINEER
 
 <hr />
 
 </div>
 
-## ◼ About me
 
-Hey, I'm **Irtizah** — a student, developer, and curious builder interested in software, technology, and the process of turning ideas into useful projects.
+<h2 align="center">◼ BEYOND THE CODE</h2>
 
-I enjoy creating tools that solve everyday problems, especially around **student life, productivity, and digital workflows**. I care about thoughtful design, practical features, and understanding how things work — not just making them look good.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=C0C0C0&center=true&vCenter=true&width=650&lines=CURIOUS+BY+NATURE.;BUILDER+BY+CHOICE.;ALWAYS+EXPLORING+WHAT'S+NEXT." alt="Animated introduction" />
+</p>
 
-- 🎓 Student, learning by building real projects.
-- 💻 Interested in Python, web development, Android, and technology.
-- 🧭 Currently growing my skills in programming and computer networking.
-- ⚙️ I value clean interfaces, useful functionality, and steady progress.
+<p align="center">
+  <img src="https://img.shields.io/badge/●_EXPLORING-PYTHON_·_ANDROID_·_NETWORKING-C0C0C0?style=flat-square&labelColor=090909" />
+</p>
 
-> *Spectator by choice. Endgame by nature.*
+I'm **Irtizah** — a student and developer interested in the engineering behind technology, from writing code to understanding the systems that connect everything.
+
+I enjoy turning ideas into real projects, experimenting with new technologies, and building things that are genuinely useful. For me, development isn't just about writing code — it's about thinking, solving problems, and constantly discovering what's possible.
+
+**// AREAS OF INTEREST**
+
+- `01` **Development** — Python, web technologies & Android.
+- `02` **Networking** — Infrastructure, computer networks & connectivity.
+- `03` **Projects** — Practical tools, digital products & thoughtful design.
+- `04` **Growth** — Learning through experimentation and building.
+
+<p align="center">
+  <strong>THINK DEEPER. BUILD BETTER. KEEP MOVING.</strong>
+</p>
+
+<p align="center">
+  <em>Spectator by choice. Endgame by nature.</em>
+</p>
+
 
 ## ◼ Projects
 
+
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">STUDLY</h3>
-      <p align="center">A student-focused productivity platform designed to bring study tools and everyday academic organisation together.</p>
-      <p align="center"><a href="https://irtizah07.github.io/Studly/"><img src="https://img.shields.io/badge/EXPLORE_STUDLY-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Studly" /></a></p>
+    <td width="50%" valign="top">
+      <h2 align="center">✦ STUDLY</h2>
+      <p align="center">
+        <strong>YOUR STUDY SPACE. REIMAGINED.</strong>
+      </p>
+      <p align="center">
+        A student-focused productivity platform bringing study tools,
+        academic organisation, and everyday productivity into one place.
+      </p>
+      <p align="center">
+        <code>PRODUCTIVITY</code> <code>EDUCATION</code> <code>WEB APP</code>
+      </p>
+      <p align="center">
+        <a href="https://irtizah07.github.io/Studly/">
+          <img src="https://img.shields.io/badge/↗_EXPLORE_STUDLY-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Studly" />
+        </a>
+      </p>
     </td>
-    <td width="33%" valign="top">
-      <h3 align="center">TASKLY</h3>
-      <p align="center">An Android-first, offline task manager concept focused on reminders, widgets, focus sessions, and a polished daily workflow.</p>
-      <p align="center"><img src="https://img.shields.io/badge/IN_DEVELOPMENT-C0C0C0?style=flat-square&labelColor=090909" alt="In development" /></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">TOOLIFY</h3>
-      <p align="center">A Telegram bot project exploring practical image-enhancement tools and automation with Python.</p>
-      <p align="center"><img src="https://img.shields.io/badge/PYTHON_PROJECT-C0C0C0?style=flat-square&labelColor=090909" alt="Python project" /></p>
+    <td width="50%" valign="top">
+      <h2 align="center">◈ TASKLY</h2>
+      <p align="center">
+        <strong>MAKE EVERY DAY COUNT.</strong>
+      </p>
+      <p align="center">
+        An Android-first, offline task manager concept built around
+        reminders, home-screen widgets, focus sessions, and a smoother daily workflow.
+      </p>
+      <p align="center">
+        <code>ANDROID</code> <code>OFFLINE</code> <code>PRODUCTIVITY</code>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-C0C0C0?style=for-the-badge&labelColor=090909" alt="In development" />
+      </p>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>MORE IDEAS IN THE WORKS · MORE BUILDS ON THE WAY</sub>
+</p>
+
 
 ## ◼ Technologies & tools
 
