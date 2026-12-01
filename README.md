@@ -2,7 +2,17 @@
 
 <img src="assets/Gemini_Generated_Image_i0uru5i0uru5i0ur (1).png" alt="IRTIZAH07 silver and black profile banner" width="100%"/>
 
-# IRTIZAH07
+
+<h1 align="center">
+  <samp>
+    IRTIZAH07<span style="color:#C0C0C0;">_</span>
+  </samp>
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=700&pause=400&color=C0C0C0&center=true&vCenter=true&width=250&lines=IRTIZAH07_" alt="IRTIZAH07 animated text" />
+</p>
+
 
 
 
@@ -16,7 +26,7 @@ STUDENT · DEVELOPER · ASPIRING NETWORK ENGINEER
 </div>
 
 
-<h2 align="center">◼ BEYOND THE CODE</h2>
+<h2 align="center">	⟡ THE DEVELOPER</h2>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=C0C0C0&center=true&vCenter=true&width=650&lines=CURIOUS+BY+NATURE.;BUILDER+BY+CHOICE.;ALWAYS+EXPLORING+WHAT'S+NEXT." alt="Animated introduction" />
@@ -30,7 +40,7 @@ I'm **Irtizah** — a student and developer interested in the engineering behind
 
 I enjoy turning ideas into real projects, experimenting with new technologies, and building things that are genuinely useful. For me, development isn't just about writing code — it's about thinking, solving problems, and constantly discovering what's possible.
 
-**// AREAS OF INTEREST**
+⧉ AREAS OF INTEREST**
 
 - `01` **Development** — Python, web technologies & Android.
 - `02` **Networking** — Infrastructure, computer networks & connectivity.
@@ -46,7 +56,7 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </p>
 
 
-## ◼ Projects
+◈ SELECTED BUILDS
 
 
 <table>
@@ -93,7 +103,7 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </p>
 
 
-## ◼ Technologies & tools
+⌬ TECHNICAL ARSENAL
 
 *Things I'm learning, experimenting with, or using across projects.*
 
@@ -140,7 +150,7 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </div>
 
 
-<h2 align="center">◈ A NOTE OF GRATITUDE</h2>
+<h2 align="center">✧ ACKNOWLEDGEMENTS</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/DEDICATED_WITH_RESPECT-AND_GRATITUDE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Dedicated with respect and gratitude" />
@@ -194,7 +204,7 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 </div>
 
-## ◼ Find me
+↗ CONNECT & EXPLORE
 
 
 <div align="center">
