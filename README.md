@@ -227,8 +227,6 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 
 
-<br />
-<h1></h1>
 <h2 align="center">◈ OUR VALUES</h2>
 
 <p align="center">
@@ -240,36 +238,55 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
     <td align="center" width="33%">
       <h3>◈ PRIVACY FIRST</h3>
       <sub>Respecting user privacy and personal information.</sub>
+      <br /><br />
+      <a href="PRIVACY.md">
+        <img src="https://img.shields.io/badge/PRIVACY_POLICY-C8A2F5?style=flat-square&labelColor=090909" />
+      </a>
     </td>
     <td align="center" width="33%">
       <h3>⌁ DATA TRANSPARENCY</h3>
-      <sub>Being clear about data collection and its purpose.</sub>
+      <sub>Clear information about data collection and usage.</sub>
+      <br /><br />
+      <a href="DATA-COLLECTION.md">
+        <img src="https://img.shields.io/badge/DATA_COLLECTION-E8B6C8?style=flat-square&labelColor=090909" />
+      </a>
     </td>
     <td align="center" width="33%">
       <h3>◇ USER CONTROL</h3>
-      <sub>Putting users in control of their own data.</sub>
+      <sub>Respecting users and their control over information.</sub>
+      <br /><br />
+      <a href="PRIVACY.md">
+        <img src="https://img.shields.io/badge/PRIVACY_RIGHTS-A7D8D8?style=flat-square&labelColor=090909" />
+      </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
       <h3>⌘ PRIVACY POLICY</h3>
       <sub>Our approach to handling and protecting information.</sub>
-      <br />
-      <sub>Coming soon</sub>
+      <br /><br />
+      <a href="PRIVACY.md">
+        <img src="https://img.shields.io/badge/READ_DOCUMENT-C8A2F5?style=flat-square&labelColor=090909" />
+      </a>
     </td>
     <td align="center" width="33%">
       <h3>© LICENSING</h3>
-      <sub>Clear terms for the use and distribution of projects.</sub>
-      <br />
-      <sub>Coming soon</sub>
+      <sub>Copyright, permissions and ownership.</sub>
+      <br /><br />
+      <a href="LICENSE">
+        <img src="https://img.shields.io/badge/VIEW_LICENSE-E8B6C8?style=flat-square&labelColor=090909" />
+      </a>
     </td>
     <td align="center" width="33%">
       <h3>✧ OPEN & HONEST</h3>
-      <sub>Building with transparency, responsibility and integrity.</sub>
+      <sub>Building with transparency and responsibility.</sub>
+      <br /><br />
+      <a href="TERMS.md">
+        <img src="https://img.shields.io/badge/TERMS_OF_USE-A7D8D8?style=flat-square&labelColor=090909" />
+      </a>
     </td>
   </tr>
 </table>
-</div>
 
 <h2 align="center">
   <span style="color:#C8A2F5;">➤ CONNECT & EXPLORE</span>
