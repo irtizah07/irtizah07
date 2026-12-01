@@ -167,7 +167,7 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━-C0C0C0?style=flat-square&labelColor=090909" alt="Divider" />
+  <img src="https://img.shields.io/badge/--------------------------------------C0C0C0?style=flat-square&labelColor=090909" alt="Divider" />
 </p>
 
 <p align="center">
