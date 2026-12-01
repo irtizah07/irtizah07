@@ -122,41 +122,42 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 <div align="center">
 
 **Languages**<br />
-![Python](https://img.shields.io/badge/Python-090909?style=flat-square&logo=python&logoColor=C0C0C0)
-![JavaScript](https://img.shields.io/badge/JavaScript-090909?style=flat-square&logo=javascript&logoColor=C0C0C0)
-![Kotlin](https://img.shields.io/badge/Kotlin-090909?style=flat-square&logo=kotlin&logoColor=C0C0C0)
-![HTML5](https://img.shields.io/badge/HTML5-090909?style=flat-square&logo=html5&logoColor=C0C0C0)
-![CSS3](https://img.shields.io/badge/CSS3-090909?style=flat-square&logo=css3&logoColor=C0C0C0)
+![Python](https://img.shields.io/badge/Python-090909?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-090909?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Kotlin](https://img.shields.io/badge/Kotlin-090909?style=flat-square&logo=kotlin&logoColor=E8B6C8)
+![HTML5](https://img.shields.io/badge/HTML5-090909?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-090909?style=flat-square&logo=css3&logoColor=1572B6)
 
 **Development**<br />
-![React](https://img.shields.io/badge/React-090909?style=flat-square&logo=react&logoColor=C0C0C0)
-![Next.js](https://img.shields.io/badge/Next.js-090909?style=flat-square&logo=nextdotjs&logoColor=C0C0C0)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-090909?style=flat-square&logo=tailwindcss&logoColor=C0C0C0)
-![Node.js](https://img.shields.io/badge/Node.js-090909?style=flat-square&logo=nodedotjs&logoColor=C0C0C0)
-![Vite](https://img.shields.io/badge/Vite-090909?style=flat-square&logo=vite&logoColor=C0C0C0)
+![React](https://img.shields.io/badge/React-090909?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-090909?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-090909?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Node.js](https://img.shields.io/badge/Node.js-090909?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Vite](https://img.shields.io/badge/Vite-090909?style=flat-square&logo=vite&logoColor=BD34FE)
 
-**Backend & platforms**<br />
-![Firebase](https://img.shields.io/badge/Firebase-090909?style=flat-square&logo=firebase&logoColor=C0C0C0)
-![Supabase](https://img.shields.io/badge/Supabase-090909?style=flat-square&logo=supabase&logoColor=C0C0C0)
-![MySQL](https://img.shields.io/badge/MySQL-090909?style=flat-square&logo=mysql&logoColor=C0C0C0)
-![Vercel](https://img.shields.io/badge/Vercel-090909?style=flat-square&logo=vercel&logoColor=C0C0C0)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-090909?style=flat-square&logo=cloudflare&logoColor=C0C0C0)
+**Backend & Platforms**<br />
+![Firebase](https://img.shields.io/badge/Firebase-090909?style=flat-square&logo=firebase&logoColor=FFCA28)
+![Supabase](https://img.shields.io/badge/Supabase-090909?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![MySQL](https://img.shields.io/badge/MySQL-090909?style=flat-square&logo=mysql&logoColor=4479A1)
+![Vercel](https://img.shields.io/badge/Vercel-090909?style=flat-square&logo=vercel&logoColor=FFFFFF)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-090909?style=flat-square&logo=cloudflare&logoColor=F38020)
 
-**Design & workflow**<br />
-![Figma](https://img.shields.io/badge/Figma-090909?style=flat-square&logo=figma&logoColor=C0C0C0)
-![Canva](https://img.shields.io/badge/Canva-090909?style=flat-square&logo=canva&logoColor=C0C0C0)
-![Git](https://img.shields.io/badge/Git-090909?style=flat-square&logo=git&logoColor=C0C0C0)
-![GitHub](https://img.shields.io/badge/GitHub-090909?style=flat-square&logo=github&logoColor=C0C0C0)
-![PowerShell](https://img.shields.io/badge/PowerShell-090909?style=flat-square&logo=powershell&logoColor=C0C0C0)
+**Networking & Infrastructure**<br />
+![Cisco](https://img.shields.io/badge/Cisco-090909?style=flat-square&logo=cisco&logoColor=049FD9)
+![Networking](https://img.shields.io/badge/Computer_Networking-090909?style=flat-square&logo=cloudflare&logoColor=F38020)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-090909?style=flat-square&logoColor=72D6C5)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-090909?style=flat-square&logo=cisco&logoColor=049FD9)
+![Linux](https://img.shields.io/badge/Linux-090909?style=flat-square&logo=linux&logoColor=FCC624)
+![Windows](https://img.shields.io/badge/Windows-090909?style=flat-square&logo=windows&logoColor=00A4EF)
 
- **Networking & Infrastructure**<br />
-![Cisco](https://img.shields.io/badge/Cisco-090909?style=flat-square&logo=cisco&logoColor=C0C0C0)
-![Networking](https://img.shields.io/badge/Computer_Networking-090909?style=flat-square&logo=cloudflare&logoColor=C0C0C0)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-090909?style=flat-square&logoColor=C0C0C0)
-![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-090909?style=flat-square&logo=cisco&logoColor=C0C0C0)
-![Linux](https://img.shields.io/badge/Linux-090909?style=flat-square&logo=linux&logoColor=C0C0C0)
-![Windows](https://img.shields.io/badge/Windows-090909?style=flat-square&logo=windows&logoColor=C0C0C0)
-</div>
+**Design & Workflow**<br />
+![Figma](https://img.shields.io/badge/Figma-090909?style=flat-square&logo=figma&logoColor=F24E1E)
+![Canva](https://img.shields.io/badge/Canva-090909?style=flat-square&logo=canva&logoColor=00C4CC)
+![Git](https://img.shields.io/badge/Git-090909?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-090909?style=flat-square&logo=github&logoColor=FFFFFF)
+![PowerShell](https://img.shields.io/badge/PowerShell-090909?style=flat-square&logo=powershell&logoColor=5391FE)
+
+
 
 <h2 align="center"><img src="https://cdn.simpleicons.org/github/C0C0C0" width="18" alt="GitHub" /> GITHUB</h2>
 
