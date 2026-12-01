@@ -117,7 +117,7 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
   <span style="color:#A7D8D8;">⌬ TECHNICAL ARSENAL</span>
 </h2>
 
-*Things I'm learning, experimenting with, or using across projects.*
+<p align="center"> Things I'm learning, experimenting with, or using across projects.*
 
 <div align="center">
 
@@ -149,9 +149,16 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 ![GitHub](https://img.shields.io/badge/GitHub-090909?style=flat-square&logo=github&logoColor=C0C0C0)
 ![PowerShell](https://img.shields.io/badge/PowerShell-090909?style=flat-square&logo=powershell&logoColor=C0C0C0)
 
+ **Networking & Infrastructure**<br />
+![Cisco](https://img.shields.io/badge/Cisco-090909?style=flat-square&logo=cisco&logoColor=C0C0C0)
+![Networking](https://img.shields.io/badge/Computer_Networking-090909?style=flat-square&logo=cloudflare&logoColor=C0C0C0)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-090909?style=flat-square&logoColor=C0C0C0)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-090909?style=flat-square&logo=cisco&logoColor=C0C0C0)
+![Linux](https://img.shields.io/badge/Linux-090909?style=flat-square&logo=linux&logoColor=C0C0C0)
+![Windows](https://img.shields.io/badge/Windows-090909?style=flat-square&logo=windows&logoColor=C0C0C0)
 </div>
 
-<h2 align="center">◼ GITHUB</h2>
+<h2 align="center"><img src="https://cdn.simpleicons.org/github/C0C0C0" width="18" alt="GitHub" /> GITHUB</h2>
 
 <p align="center">
   <strong>Explore my GitHub</strong>
@@ -294,13 +301,6 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 
 <div align="center">
-
- <img src="./assets/Gemini_Generated_Image_ckev56ckev56ckev.png"
-     alt="IRTIZAH07 profile logo"
-     width="150"
-     style="border-radius: 50%; border: 1px solid #C0C0C0; padding: 5px;" />
-
-  <br>
 
   [![Instagram](https://img.shields.io/badge/Instagram-%40irtizah.4-C0C0C0?style=for-the-badge&logo=instagram&logoColor=black&labelColor=090909)](https://instagram.com/irtizah.4)
  [![Email](https://img.shields.io/badge/Email-irtizah713%40gmail.com-C0C0C0?style=for-the-badge&logo=gmail&logoColor=black&labelColor=090909)](mailto:irtizah713@gmail.com)
