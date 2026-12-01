@@ -229,6 +229,46 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 <br />
 <h1></h1>
+<h2 align="center">◈ OUR VALUES</h2>
+
+<p align="center">
+  <sub>THE PRINCIPLES BEHIND EVERYTHING I BUILD</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>◈ PRIVACY FIRST</h3>
+      <sub>Respecting user privacy and personal information.</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>⌁ DATA TRANSPARENCY</h3>
+      <sub>Being clear about data collection and its purpose.</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>◇ USER CONTROL</h3>
+      <sub>Putting users in control of their own data.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <h3>⌘ PRIVACY POLICY</h3>
+      <sub>Our approach to handling and protecting information.</sub>
+      <br />
+      <sub>Coming soon</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>© LICENSING</h3>
+      <sub>Clear terms for the use and distribution of projects.</sub>
+      <br />
+      <sub>Coming soon</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>✧ OPEN & HONEST</h3>
+      <sub>Building with transparency, responsibility and integrity.</sub>
+    </td>
+  </tr>
+</table>
 </div>
 
 <h2 align="center">
@@ -261,21 +301,35 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </div>
 <br />
 
+<table align="center" border="0">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="/assets/Gemini_Generated_Image_ckev56ckev56ckev.png"
+           width="98"
+           height="98"
+           alt="IRTIZAH07 Profile Picture" />
+    </td>
+    <td align="left" valign="middle">
+      <h2>IRTIZAH07™</h2>
+      <sub>STUDENT · DEVELOPER · BUILDER</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  
+  <strong>© 2026 IRTIZAH07™</strong>
+  <br />
+  <sub>ALL RIGHTS RESERVED.</sub>
 </p>
 
 <p align="center">
-  <strong>© 2026 IRTIZAH07</strong>
-  <br />
-  <sub>ALL RIGHTS RESERVED.</sub>
-  <br /><br />
-  <sub>
-    Designed & Developed with dedication by
-    <strong>IRTIZAH07</strong>
-  </sub>
+  <sub>Designed & Developed by <strong>IRTIZAH07</strong></sub>
   <br />
   <sub>LEARN · BUILD · EVOLVE</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C8A2F5,50:E8B6C8,100:A7D8D8&height=2&section=header" width="45%" />
 </p>
 
 <br />
