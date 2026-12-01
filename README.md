@@ -3,22 +3,26 @@
 <img src="assets/Gemini_Generated_Image_i0uru5i0uru5i0ur (1).png" alt="IRTIZAH07 silver and black profile banner" width="100%"/>
 
 
+
 <h1 align="center">
-  <samp>
-    IRTIZAH07<span style="color:#C0C0C0;">_</span>
-  </samp>
+  <samp></samp>
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=700&pause=400&color=C0C0C0&center=true&vCenter=true&width=250&lines=IRTIZAH07_" alt="IRTIZAH07 animated text" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=32&duration=1800&pause=700&color=C0C0C0&center=true&vCenter=true&width=500&lines=IRTIZAH07;STUDENT+%7C+DEVELOPER;BUILDING+WHAT'S+NEXT;THINK.+BUILD.+EVOLVE." alt="Animated IRTIZAH07 introduction" />
 </p>
+
+<p align="center">
+  
+</p>
+
 
 
 
 
 **STUDENT / DEVELOPER**
 
-*Driven by curiosity. Defined by progress. Building one project at a time. 
+Driven by curiosity. Defined by progress. Building one project at a time. 
 STUDENT · DEVELOPER · ASPIRING NETWORK ENGINEER
 
 <hr />
@@ -26,11 +30,16 @@ STUDENT · DEVELOPER · ASPIRING NETWORK ENGINEER
 </div>
 
 
-<h2 align="center">	⟡ THE DEVELOPER</h2>
+<h2 align="center">
+  <span style="color:#C8A2F5;">⟡ THE DEVELOPER</span>
+</h2>
+ 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=C0C0C0&center=true&vCenter=true&width=650&lines=CURIOUS+BY+NATURE.;BUILDER+BY+CHOICE.;ALWAYS+EXPLORING+WHAT'S+NEXT." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1800&pause=900&color=C8A2F5&center=true&vCenter=true&width=650&lines=CURIOUS+BY+NATURE.;BUILDER+BY+CHOICE.;ALWAYS+EXPLORING+WHAT'S+NEXT." 
+  alt="Animated introduction" />
 </p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_EXPLORING-PYTHON_·_ANDROID_·_NETWORKING-C0C0C0?style=flat-square&labelColor=090909" />
@@ -40,7 +49,7 @@ I'm **Irtizah** — a student and developer interested in the engineering behind
 
 I enjoy turning ideas into real projects, experimenting with new technologies, and building things that are genuinely useful. For me, development isn't just about writing code — it's about thinking, solving problems, and constantly discovering what's possible.
 
-⧉ AREAS OF INTEREST**
+<b>⧉ AREAS OF INTEREST</b>
 
 - `01` **Development** — Python, web technologies & Android.
 - `02` **Networking** — Infrastructure, computer networks & connectivity.
@@ -56,7 +65,9 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </p>
 
 
-◈ SELECTED BUILDS
+<h2 align="center">
+  <span style="color:#E8B6C8;">◈ SELECTED BUILDS</span>
+</h2>
 
 
 <table>
@@ -102,8 +113,9 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
   <sub>MORE IDEAS IN THE WORKS · MORE BUILDS ON THE WAY</sub>
 </p>
 
-
-⌬ TECHNICAL ARSENAL
+<h2 align="center">
+  <span style="color:#A7D8D8;">⌬ TECHNICAL ARSENAL</span>
+</h2>
 
 *Things I'm learning, experimenting with, or using across projects.*
 
@@ -139,42 +151,53 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 </div>
 
-## ◼ GitHub
+<h2 align="center">◼ GITHUB</h2>
 
-<div align="center">
+<p align="center">
+  <strong>Explore my GitHub</strong>
+</p>
 
-**Explore my GitHub**
+<p align="center">
+  <a href="https://github.com/irtizah07?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-C8A2F5?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+  <a href="https://github.com/irtizah07?tab=overview">
+    <img src="https://img.shields.io/badge/CONTRIBUTIONS-E8B6C8?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+  <a href="https://github.com/irtizah07/Studly">
+    <img src="https://img.shields.io/badge/STUDLY-A7D8D8?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
 
-[Repositories](https://github.com/irtizah07?tab=repositories) · [Contribution activity](https://github.com/irtizah07?tab=overview&from=2026-01-01) · [Studly](https://github.com/irtizah07/Studly)
+<h2 align="center">
+  <span style="color:#E8B6C8;">✧ ACKNOWLEDGEMENTS</span>
+</h2>
 
-</div>
 
-
-<h2 align="center">✧ ACKNOWLEDGEMENTS</h2>
+<h1 align="center">
+  <strong><em>SHEIKH UMAR SIR</em></strong>
+</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/DEDICATED_WITH_RESPECT-AND_GRATITUDE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Dedicated with respect and gratitude" />
 </p>
-
-<br />
-
 <p align="center">
-  <em>"Behind every achievement is a lesson, a mentor, and someone who believed in the potential to grow."</em>
+  <sub>
+    <span style="color:#C8A2F5;">MY TEACHER</span>
+    ·
+    <span style="color:#E8B6C8;">MY INSPIRATION</span>
+  </sub>
 </p>
 
-<br />
-
 <p align="center">
-  <sub>MY TEACHER · MY INSPIRATION</sub>
+  
 </p>
 
-<h1 align="center">
-  <strong>
-    <span style="font-family: Georgia, 'Times New Roman', serif; letter-spacing: 2px;">
-      SHEIKH UMAR SIR
-    </span>
-  </strong>
-</h1>
+<p align="center">
+  <em>
+    "Behind every achievement is a lesson, a mentor, and someone who believed in the potential to grow."
+  </em>
+</p>
 
 <p align="center">
   Thank you for your guidance, patience, and encouragement.
@@ -189,7 +212,9 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 </p>
 
 <p align="center">
-  <strong>Grateful to be your student. Proud to carry your lessons forward.</strong>
+  <strong>
+    Grateful to be your student. Proud to carry your lessons forward.
+  </strong>
 </p>
 
 <br />
@@ -200,11 +225,15 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
   <strong>— Irtizah</strong>
 </p>
 
-<br />
 
+
+<br />
+<h1></h1>
 </div>
 
-↗ CONNECT & EXPLORE
+<h2 align="center">
+  <span style="color:#C8A2F5;">➤ CONNECT & EXPLORE</span>
+</h2>
 
 
 <div align="center">
@@ -223,8 +252,30 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 <br />
 
-*Built with focus. Styled in silver & black. Always climbing.*
+<p align="center">
+  <em>From curiosity to creation — one idea at a time.</em>
+</p>
 
 <hr />
 
 </div>
+<br />
+
+<p align="center">
+  
+</p>
+
+<p align="center">
+  <strong>© 2026 IRTIZAH07</strong>
+  <br />
+  <sub>ALL RIGHTS RESERVED.</sub>
+  <br /><br />
+  <sub>
+    Designed & Developed with dedication by
+    <strong>IRTIZAH07</strong>
+  </sub>
+  <br />
+  <sub>LEARN · BUILD · EVOLVE</sub>
+</p>
+
+<br />
