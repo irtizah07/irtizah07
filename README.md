@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/Gemini_Generated_Image_ckev56ckev56ckev.png" alt="IRTIZAH07 silver and black profile banner" width="100%"/>
+<img src="assets/Gemini_Generated_Image_i0uru5i0uru5i0ur (1).png" alt="IRTIZAH07 silver and black profile banner" width="100%"/>
 
 # IRTIZAH07
 
