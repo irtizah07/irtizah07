@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="IRTIZAH07 silver and black profile banner" width="100%"/>
+<img src="./assets/banner.jpg" alt="IRTIZAH07 silver and black profile banner" width="100%"/>
 
 # IRTIZAH07
 
-<img src="assets/logo.jpg" alt="IRTIZAH07 profile logo" width="150"/>
+<img src="./assets/logo.jpg" alt="IRTIZAH07 profile logo" width="150"/>
 
 **STUDENT / DEVELOPER**
 
@@ -13,7 +13,7 @@
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-%40irtizah.4-C0C0C0?style=for-the-badge&logo=instagram&logoColor=black&labelColor=090909)](https://instagram.com/irtizah.4)
 [![Email](https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-C0C0C0?style=for-the-badge&logo=gmail&logoColor=black&labelColor=090909)](mailto:irtizah713@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:C0C0C0,100:000000" width="100%" alt="" />
+<hr />
 
 </div>
 
@@ -92,12 +92,9 @@ I enjoy creating tools that solve everyday problems, especially around **student
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=irtizah07&show_icons=true&hide_border=true&bg_color=090909&title_color=C0C0C0&text_color=A3A3A3&icon_color=E5E5E5&include_all_commits=false&count_private=false" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irtizah07&layout=compact&hide_border=true&bg_color=090909&title_color=C0C0C0&text_color=A3A3A3&include_all_commits=false&count_private=false" alt="Most used languages" />
+**Explore my GitHub**
 
-<br />
-
-<img src="https://streak-stats.demolab.com?user=irtizah07&hide_border=true&background=090909&ring=C0C0C0&fire=E5E5E5&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C0C0C0&sideLabels=A3A3A3&dates=737373" alt="GitHub contribution streak" />
+[Repositories](https://github.com/irtizah07?tab=repositories) · [Contribution activity](https://github.com/irtizah07?tab=overview&from=2026-01-01) · [Studly](https://github.com/irtizah07/Studly)
 
 </div>
 
@@ -136,6 +133,6 @@ Every project I build carries a part of what you gave me. I am proud to be your 
 
 *Built with focus. Styled in silver & black. Always climbing.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:000000,100:3A3A3A&section=footer" width="100%" alt="" />
+<hr />
 
 </div>
