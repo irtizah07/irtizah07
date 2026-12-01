@@ -4,7 +4,7 @@
 
 # IRTIZAH07
 
-<img src="./assets/logo.jpg" alt="IRTIZAH07 profile logo" width="150"/>
+<img src="assets/Gemini_Generated_Image_ckev56ckev56ckev.png" alt="IRTIZAH07 profile logo" width="150"/>
 
 **STUDENT / DEVELOPER**
 
