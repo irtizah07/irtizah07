@@ -67,8 +67,6 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
 
 <h2 align="center">
   <span style="color:#E8B6C8;">◈ SELECTED BUILDS</span>
-</h2>
-
 
 <table>
   <tr>
@@ -90,29 +88,32 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h2 align="center">◈ TASKLY</h2>
+
+  <td width="50%" valign="top">
+      <h2 align="center">◈ COINWISE</h2>
       <p align="center">
-        <strong>MAKE EVERY DAY COUNT.</strong>
+        <strong>MAKE EVERY COIN COUNT.</strong>
       </p>
       <p align="center">
-        An Android-first, offline task manager concept built around
-        reminders, home-screen widgets, focus sessions, and a smoother daily workflow.
+        An Android-first, offline personal finance tracker designed
+        to help manage expenses, track savings, monitor budgets,
+        and take control of your financial future.
       </p>
       <p align="center">
-        <code>ANDROID</code> <code>OFFLINE</code> <code>PRODUCTIVITY</code>
+        <code>ANDROID</code> <code>OFFLINE</code> <code>FINANCE</code>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-C0C0C0?style=for-the-badge&labelColor=090909" alt="In development" />
       </p>
+      <p align="center">
+        <a href="https://irtizah07.github.io/Coinwise/">
+          <img src="https://img.shields.io/badge/↗_EXPLORE_COINWISE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Coinwise" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <sub>MORE IDEAS IN THE WORKS · MORE BUILDS ON THE WAY</sub>
-</p>
-
+```
 <h2 align="center">
   <span style="color:#A7D8D8;">⌬ TECHNICAL ARSENAL</span>
 </h2>
