@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="IRTIZAH07 — student, developer and curious builder. Explore projects, technical interests and the journey behind the work." />
+  <title>IRTIZAH07 — Student · Developer · Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#101010;--panel2:#141414;--line:rgba(255,255,255,.1);--muted:#929292;--text:#f2f2f0;--soft:#c8c8c4;--max:1160px;--mono:'DM Mono',monospace;--sans:'Manrope',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+    body:after{content:"";position:fixed;width:480px;height:480px;border-radius:50%;top:-260px;right:-130px;background:rgba(255,255,255,.055);filter:blur(100px);z-index:-1;pointer-events:none}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono{font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase}.muted{color:var(--muted)}
+    .topbar{height:78px;position:sticky;top:0;z-index:20;background:rgba(9,9,9,.78);backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:.3s}.topbar.scrolled{border-color:var(--line)}
+    .nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.13em;font-size:14px}.brand span{color:#858585}.navlinks{display:flex;gap:32px;align-items:center}.navlinks a{font:11px var(--mono);letter-spacing:.1em;color:#a5a5a5;transition:.2s}.navlinks a:hover{color:#fff}.nav-cta{border:1px solid var(--line);padding:10px 15px;border-radius:4px;color:#eee!important}.menu{display:none;background:none;border:0;color:white;font-size:22px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:50px;padding:86px 0 100px;position:relative}.eyebrow{display:flex;align-items:center;gap:12px;color:#aaa;font:11px var(--mono);letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#d6d6d2;box-shadow:0 0 16px #ddd;animation:pulse 2s infinite}
+    @keyframes pulse{50%{opacity:.35;box-shadow:0 0 3px #ddd}}.hero h1{font-size:clamp(58px,8.4vw,112px);line-height:.98;letter-spacing:-.085em;margin:28px 0 18px;font-weight:800}.hero h1 .outline{color:transparent;-webkit-text-stroke:1px #aaa}.hero-sub{font-size:clamp(17px,2vw,21px);color:#b9b9b5;min-height:34px}.typed{color:#f4f4f1}.caret{display:inline-block;width:2px;height:1em;background:#ddd;margin-left:4px;vertical-align:-2px;animation:blink .8s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+    .hero-copy{max-width:560px;color:#92928f;font-size:14px;margin:24px 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid var(--line);border-radius:4px;font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:transform .25s,border-color .25s,background .25s}.btn:hover{transform:translateY(-3px);border-color:#777}.btn.primary{background:#eee;color:#090909;border-color:#eee}.btn.primary:hover{background:#ccc}
+    .hero-visual{height:440px;display:grid;place-items:center;position:relative}.orbit{width:min(390px,80vw);aspect-ratio:1;border:1px solid rgba(255,255,255,.13);border-radius:50%;position:relative;display:grid;place-items:center;animation:rotate 42s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.09);border-radius:50%}.orbit:before{inset:34px}.orbit:after{inset:75px}@keyframes rotate{to{transform:rotate(360deg)}}.orbit-node{position:absolute;width:8px;height:8px;border-radius:50%;background:#eee;box-shadow:0 0 18px rgba(255,255,255,.6)}.orbit-node.n1{top:12%;left:25%}.orbit-node.n2{right:7%;top:56%;width:5px;height:5px}.orbit-node.n3{bottom:10%;left:32%;width:6px;height:6px}.core{position:absolute;inset:0;display:grid;place-items:center;animation:rotateBack 42s linear infinite}@keyframes rotateBack{to{transform:rotate(-360deg)}}.monogram{width:170px;height:170px;border:1px solid rgba(255,255,255,.24);background:linear-gradient(145deg,#1d1d1d,#090909 65%);box-shadow:0 25px 80px rgba(0,0,0,.65),inset 0 1px rgba(255,255,255,.12);border-radius:28px;display:grid;place-items:center;font-size:64px;font-weight:800;letter-spacing:-.12em}.visual-caption{position:absolute;bottom:8px;right:0;font:10px var(--mono);letter-spacing:.16em;color:#777}
+    .ticker{border-block:1px solid var(--line);overflow:hidden;padding:16px 0;background:rgba(255,255,255,.015)}.ticker-track{display:flex;width:max-content;animation:marquee 34s linear infinite}.ticker span{font:10px var(--mono);letter-spacing:.18em;color:#777;padding:0 28px;white-space:nowrap}.ticker b{color:#bbb;font-weight:400}@keyframes marquee{to{transform:translateX(-50%)}}
+    section{padding:112px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}.kicker{font:10px var(--mono);color:#777;letter-spacing:.18em;text-transform:uppercase}.section-head h2{font-size:clamp(34px,5vw,54px);letter-spacing:-.065em;line-height:1.05;margin:12px 0 0}.section-note{font-size:12px;color:#777;max-width:260px;text-align:right}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px}.about-text{font-size:16px;color:#aaa;max-width:650px}.about-text strong{color:#eee;font-weight:600}.about-text p{margin:0 0 18px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:22px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.008));min-height:120px}.fact .number{font:24px var(--mono);color:#eee}.fact small{display:block;color:#777;font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;margin-top:12px}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}.project{border:1px solid var(--line);background:linear-gradient(145deg,#121212,#0b0b0b);padding:30px;min-height:300px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:.35s}.project:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.3)}.project:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(255,255,255,.07);border-radius:50%;right:-80px;top:-95px;box-shadow:0 0 0 24px rgba(255,255,255,.018),0 0 0 50px rgba(255,255,255,.012)}.project-top{display:flex;justify-content:space-between;align-items:center;color:#777;font:10px var(--mono);letter-spacing:.12em}.project-mark{font-size:30px;color:#ddd;margin:28px 0 12px}.project h3{font-size:28px;letter-spacing:-.05em;margin:0 0 8px}.project p{color:#92928e;font-size:13px;max-width:430px;margin:0 0 24px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font:9px var(--mono);letter-spacing:.08em;color:#aaa;border:1px solid var(--line);padding:6px 9px}.project-link{position:absolute;right:28px;bottom:27px;color:#ddd;font-size:18px;transition:.2s}.project:hover .project-link{transform:translate(3px,-3px)}
+    .arsenal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.skill-group{padding:24px;border:1px solid var(--line);background:#0e0e0e;min-height:190px;transition:.3s}.skill-group:hover{background:#141414;border-color:#555}.skill-icon{font:20px var(--mono);color:#bbb}.skill-group h3{font-size:14px;margin:16px 0 14px}.skill-list{display:flex;flex-wrap:wrap;gap:7px}.skill-list span{font:10px var(--mono);color:#92928e;background:#171717;border:1px solid rgba(255,255,255,.06);padding:7px 9px}.skill-foot{margin-top:30px;color:#6f6f6c;font:10px var(--mono);letter-spacing:.1em}
+    .journey{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.journey article{background:var(--bg);padding:26px;min-height:180px}.journey .index{font:10px var(--mono);color:#777}.journey h3{font-size:17px;margin:25px 0 8px}.journey p{font-size:12px;color:#888;margin:0}
+    .thanks{padding:50px;border:1px solid var(--line);background:linear-gradient(120deg,#151515,#0b0b0b);text-align:center}.thanks .quote{font-size:clamp(20px,3vw,30px);letter-spacing:-.04em;max-width:760px;margin:18px auto;color:#d7d7d3}.thanks p{font-size:12px;color:#858581;margin:0}.thanks .name{font:11px var(--mono);letter-spacing:.16em;color:#aaa;margin-top:22px}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact h2{font-size:clamp(38px,6vw,68px);letter-spacing:-.07em;line-height:1;margin:14px 0}.contact p{color:#888;font-size:13px}.contact-links{display:flex;flex-direction:column;gap:10px;min-width:220px}.contact-links a{padding:13px 15px;border:1px solid var(--line);font:10px var(--mono);letter-spacing:.1em;display:flex;justify-content:space-between;transition:.2s}.contact-links a:hover{border-color:#777;background:#111}
+    footer{padding:28px 0;color:#666;font:9px var(--mono);letter-spacing:.1em}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.delay1{transition-delay:.1s}.delay2{transition-delay:.2s}.delay3{transition-delay:.3s}
+    @media(max-width:800px){.navlinks{gap:16px}.hero{grid-template-columns:1fr;min-height:auto;padding:90px 0 70px}.hero-visual{height:330px;grid-row:1}.orbit{width:280px}.monogram{width:130px;height:130px;font-size:48px}.visual-caption{right:10px;bottom:0}.about-grid{grid-template-columns:1fr;gap:30px}.arsenal-grid{grid-template-columns:1fr 1fr}.journey{grid-template-columns:1fr}.journey article{min-height:130px}.journey h3{margin-top:15px}.contact{align-items:flex-start;flex-direction:column}.contact-links{width:100%}}
+    @media(max-width:560px){.wrap{width:min(100% - 34px,var(--max))}.topbar{height:66px}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:#0d0d0d;border-bottom:1px solid var(--line);padding:22px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.hero{padding-top:48px;gap:18px}.hero-visual{height:260px}.orbit{width:230px}.monogram{width:108px;height:108px;font-size:40px;border-radius:20px}.hero h1{font-size:clamp(55px,17vw,82px)}.hero-copy{font-size:13px}.section-head{align-items:flex-start;flex-direction:column}.section-note{text-align:left}.projects{grid-template-columns:1fr}.project{min-height:280px;padding:24px}.arsenal-grid{grid-template-columns:1fr}.facts{gap:8px}.fact{padding:16px;min-height:105px}section{padding:78px 0}.thanks{padding:30px 20px}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="wrap nav">
+      <a class="brand" href="#top">IR<span>TIZAH</span>07<span>™</span></a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#about">ABOUT</a><a href="#work">BUILDS</a><a href="#arsenal">ARSENAL</a><a href="#journey">JOURNEY</a><a href="#contact" class="nav-cta">LET'S CONNECT ↗</a>
+      </nav>
+      <button class="menu" id="menu" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div class="hero-content">
+        <div class="eyebrow"><i class="dot"></i> INDEPENDENTLY CURIOUS · ALWAYS LEARNING</div>
+        <h1>THINK.<br><span class="outline">BUILD.</span><br>EVOLVE.</h1>
+        <div class="hero-sub">I am <span class="typed" id="typed">Irtizah</span><span class="caret"></span></div>
+        <p class="hero-copy">A student, developer and technology enthusiast exploring how ideas become useful digital experiences. I learn by experimenting, building and improving — one project at a time.</p>
+        <div class="actions"><a class="btn primary" href="#work">EXPLORE MY BUILDS <span>↘</span></a><a class="btn" href="https://github.com/irtizah07" target="_blank" rel="noreferrer">GITHUB PROFILE ↗</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Animated abstract 07 monogram">
+        <div class="orbit"><i class="orbit-node n1"></i><i class="orbit-node n2"></i><i class="orbit-node n3"></i><div class="core"><div class="monogram">07</div></div></div>
+        <div class="visual-caption">DESIGNING · DEVELOPING · DISCOVERING</div>
+      </div>
+    </div>
+
+    <div class="ticker" aria-label="Areas of interest"><div class="ticker-track">
+      <span><b>01</b> SOFTWARE DEVELOPMENT</span><span>✳</span><span><b>02</b> ANDROID</span><span>✳</span><span><b>03</b> COMPUTER NETWORKS</span><span>✳</span><span><b>04</b> PRODUCT THINKING</span><span>✳</span><span><b>05</b> CREATIVE ENGINEERING</span><span>✳</span>
+      <span><b>01</b> SOFTWARE DEVELOPMENT</span><span>✳</span><span><b>02</b> ANDROID</span><span>✳</span><span><b>03</b> COMPUTER NETWORKS</span><span>✳</span><span><b>04</b> PRODUCT THINKING</span><span>✳</span><span><b>05</b> CREATIVE ENGINEERING</span><span>✳</span>
+    </div></div>
+
+    <section id="about"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">01 / A LITTLE ABOUT ME</div><h2>Curiosity into<br>something real.</h2></div><p class="section-note">Not claiming to know it all.<br>Here to learn, make and get better.</p></div>
+      <div class="about-grid">
+        <div class="about-text reveal"><p>I'm <strong>Irtizah</strong> — a student and aspiring developer interested in the technology behind the tools we use every day.</p><p>I enjoy turning ideas into practical projects, exploring software development and understanding how systems work. My interests stretch from <strong>Android and web development</strong> to <strong>computer networking and infrastructure</strong>.</p><p>This portfolio is a snapshot of my learning journey: the things I have built, the tools I am exploring and the ideas I want to bring to life next.</p></div>
+        <div class="facts reveal delay1"><div class="fact"><div class="number">01</div><small>Build through practice</small></div><div class="fact"><div class="number">02</div><small>Stay curious</small></div><div class="fact"><div class="number">03</div><small>Think independently</small></div><div class="fact"><div class="number">∞</div><small>Room to improve</small></div></div>
+      </div>
+    </div></section>
+
+    <section id="work"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">02 / SELECTED BUILDS</div><h2>Ideas, made tangible.</h2></div><p class="section-note">A few projects from my<br>ongoing development journey.</p></div>
+      <div class="projects">
+        <a class="project reveal" href="https://irtizah07.github.io/Studly/" target="_blank" rel="noreferrer"><div class="project-top"><span>01 — EDUCATION / PRODUCTIVITY</span><span>2026</span></div><div class="project-mark">✳</div><h3>Studly</h3><p>A student-focused productivity platform bringing academic organisation, study tools and everyday planning into one space.</p><div class="tags"><span class="tag">STUDENT TOOL</span><span class="tag">PRODUCTIVITY</span><span class="tag">WEB</span></div><span class="project-link">↗</span></a>
+        <a class="project reveal delay1" href="https://irtizah07.github.io/Coinwise/" target="_blank" rel="noreferrer"><div class="project-top"><span>02 — FINANCE / ANDROID</span><span>2026</span></div><div class="project-mark">◈</div><h3>Coinwise</h3><p>An Android-first personal finance tracker concept focused on managing expenses, budgets and savings with locally stored data.</p><div class="tags"><span class="tag">ANDROID</span><span class="tag">KOTLIN</span><span class="tag">OFFLINE-FIRST</span></div><span class="project-link">↗</span></a>
+      </div>
+      <p class="muted mono" style="font-size:10px;margin-top:22px">MORE EXPERIMENTS AND BUILDS WILL APPEAR HERE AS THEY TAKE SHAPE.</p>
+    </div></section>
+
+    <section id="arsenal"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">03 / TECHNICAL ARSENAL</div><h2>Tools I explore.</h2></div><p class="section-note">A living toolkit — some used in projects,<br>others currently being explored.</p></div>
+      <div class="arsenal-grid">
+        <article class="skill-group reveal"><div class="skill-icon">⌘</div><h3>Languages & Web</h3><div class="skill-list"><span>Python</span><span>JavaScript</span><span>Kotlin</span><span>HTML</span><span>CSS</span></div></article>
+        <article class="skill-group reveal delay1"><div class="skill-icon">▧</div><h3>Application Development</h3><div class="skill-list"><span>Android</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Vite</span></div></article>
+        <article class="skill-group reveal delay2"><div class="skill-icon">⌁</div><h3>Backend & Platforms</h3><div class="skill-list"><span>Firebase</span><span>Supabase</span><span>MySQL</span><span>GitHub</span><span>Vercel</span><span>Cloudflare</span></div></article>
+        <article class="skill-group reveal"><div class="skill-icon">⎔</div><h3>Networking & Systems</h3><div class="skill-list"><span>TCP/IP</span><span>Computer Networks</span><span>Cisco</span><span>Packet Tracer</span><span>Linux</span><span>Windows</span></div></article>
+        <article class="skill-group reveal delay1"><div class="skill-icon">◫</div><h3>Design & Workflow</h3><div class="skill-list"><span>Figma</span><span>Canva</span><span>Git</span><span>GitHub</span><span>PowerShell</span><span>VS Code</span></div></article>
+        <article class="skill-group reveal delay2"><div class="skill-icon">◎</div><h3>Current Focus</h3><div class="skill-list"><span>Android Development</span><span>Networking Fundamentals</span><span>Better UI</span><span>Problem Solving</span></div></article>
+      </div>
+      <div class="skill-foot">TOOLS ARE PART OF THE JOURNEY — CURIOSITY IS THE ENGINE.</div>
+    </div></section>
+
+    <section id="journey"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">04 / THE APPROACH</div><h2>Learn. Make. Refine.</h2></div><p class="section-note">Progress is a process,<br>not a finished status.</p></div>
+      <div class="journey">
+        <article class="reveal"><div class="index">PHASE / 01</div><h3>Explore the fundamentals</h3><p>Understand the concepts, ask questions and build a strong technical foundation.</p></article>
+        <article class="reveal delay1"><div class="index">PHASE / 02</div><h3>Build practical projects</h3><p>Turn learning into working experiments, useful tools and real user experiences.</p></article>
+        <article class="reveal delay2"><div class="index">PHASE / 03</div><h3>Improve with intention</h3><p>Review what works, fix what doesn't and keep raising the quality of the work.</p></article>
+      </div>
+    </div></section>
+
+    <section><div class="wrap"><div class="thanks reveal"><div class="kicker">WITH RESPECT & GRATITUDE</div><div class="quote">“A good teacher leaves more than knowledge — they leave a way of thinking.”</div><p>Dedicated to <strong style="color:#ddd">Sheikh Umar Sir</strong>, with sincere thanks for the guidance, patience and encouragement.</p><div class="name">— IRTIZAH</div></div></div></section>
+
+    <section id="contact"><div class="wrap contact"><div class="reveal"><div class="kicker">05 / OPEN TO CONNECTIONS</div><h2>Have an idea?<br><span class="muted">Let's connect.</span></h2><p>Find my work, follow the journey or get in touch.</p></div><div class="contact-links reveal delay1"><a href="https://github.com/irtizah07" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a><a href="https://instagram.com/irtizah.4" target="_blank" rel="noreferrer">INSTAGRAM <span>↗</span></a><a href="mailto:irtizah713@gmail.com">EMAIL <span>↗</span></a></div></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 IRTIZAH07™ — ALL RIGHTS RESERVED.</span><span>DESIGNED & DEVELOPED BY IRTIZAH07</span><span>LEARN · BUILD · EVOLVE</span></div></footer>
+  <script>
+    const header=document.querySelector('.topbar');
+    window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>20),{passive:true});
+    const words=['Irtizah.','a student.','a developer in progress.','an enthusiastic builder.'];let wi=0,ci=0,deleting=false;const typed=document.getElementById('typed');
+    function type(){const word=words[wi];typed.textContent=word.slice(0,ci);if(!deleting&&ci<word.length){ci++;setTimeout(type,95)}else if(!deleting){deleting=true;setTimeout(type,1150)}else if(ci>0){ci--;setTimeout(type,42)}else{deleting=false;wi=(wi+1)%words.length;setTimeout(type,280)}}type();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+  </script>
+</body>
+</html>
