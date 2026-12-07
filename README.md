@@ -64,56 +64,85 @@ I enjoy turning ideas into real projects, experimenting with new technologies, a
   <em>Spectator by choice. Endgame by nature.</em>
 </p>
 
+## ◈ SELECTED BUILDS
 
-<h2 align="center">
-  <span style="color:#E8B6C8;">◈ SELECTED BUILDS</span>
+<p align="center">
+  <i>A collection of ideas, experiments and products built with purpose.</i>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h2 align="center">✦ STUDLY</h2>
-      <p align="center">
-        <strong>YOUR STUDY SPACE. REIMAGINED.</strong>
-      </p>
-      <p align="center">
-        A student-focused productivity platform bringing study tools,
-        academic organisation, and everyday productivity into one place.
-      </p>
-      <p align="center">
-        <code>PRODUCTIVITY</code> <code>EDUCATION</code> <code>WEB APP</code>
-      </p>
-      <p align="center">
-        <a href="https://irtizah07.github.io/Studly/">
-          <img src="https://img.shields.io/badge/↗_EXPLORE_STUDLY-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Studly" />
-        </a>
-      </p>
-    </td>
+<div align="center">
 
-  <td width="50%" valign="top">
-      <h2 align="center">◈ COINWISE</h2>
-      <p align="center">
-        <strong>MAKE EVERY COIN COUNT.</strong>
-      </p>
-      <p align="center">
-        An Android-first, offline personal finance tracker designed
-        to help manage expenses, track savings, monitor budgets,
-        and take control of your financial future.
-      </p>
-      <p align="center">
-        <code>ANDROID</code> <code>OFFLINE</code> <code>FINANCE</code>
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-C0C0C0?style=for-the-badge&labelColor=090909" alt="In development" />
-      </p>
-      <p align="center">
-        <a href="https://irtizah07.github.io/Coinwise/">
-          <img src="https://img.shields.io/badge/↗_EXPLORE_COINWISE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Coinwise" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-```
+### ✦ STUDLY
+**YOUR STUDY SPACE. REIMAGINED.**
+
+A student-focused productivity platform combining study tools, academic organisation and everyday productivity.
+
+`EDUCATION` `PRODUCTIVITY` `WEB APP`
+
+<img src="https://img.shields.io/badge/●_LIVE-16A34A?style=flat-square" alt="Live"/>
+
+<a href="https://irtizah07.github.io/Studly/"><img src="https://img.shields.io/badge/EXPLORE-WEBSITE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Studly"/></a>
+<a href="https://github.com/irtizah07/Studly"><img src="https://img.shields.io/badge/VIEW-SOURCE-090909?style=for-the-badge&logo=github&logoColor=C0C0C0" alt="Studly on GitHub"/></a>
+
+</div>
+
+<hr/>
+
+<div align="center">
+
+### ◈ COINWISE
+**MAKE EVERY COIN COUNT.**
+
+An offline-first Android finance tracker for managing expenses, budgets, savings and personal finances.
+
+`ANDROID` `KOTLIN` `FINANCE`
+
+<img src="https://img.shields.io/badge/●_IN_DEVELOPMENT-EAB308?style=flat-square" alt="In Development"/>
+
+<a href="https://irtizah07.github.io/Coinwise/"><img src="https://img.shields.io/badge/EXPLORE-WEBSITE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Coinwise"/></a>
+<a href="https://github.com/irtizah07/Coinwise/releases/download/v1.0.0/base.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Coinwise APK"/></a>
+<a href="https://github.com/irtizah07/Coinwise"><img src="https://img.shields.io/badge/VIEW-SOURCE-090909?style=for-the-badge&logo=github&logoColor=C0C0C0" alt="Coinwise on GitHub"/></a>
+
+</div>
+
+<hr/>
+
+<div align="center">
+
+### ◇ INKORA
+**A CALMER SPACE FOR YOUR THOUGHTS.**
+
+An Android notes app for capturing ideas, organising connected thoughts and exploring creativity through an interactive Detective Board.
+
+`ANDROID` `KOTLIN` `JETPACK COMPOSE`
+
+<img src="https://img.shields.io/badge/●_LIVE-16A34A?style=flat-square" alt="Live"/>
+
+<a href="https://irtizah07.github.io/inkora/"><img src="https://img.shields.io/badge/EXPLORE-WEBSITE-C0C0C0?style=for-the-badge&labelColor=090909" alt="Explore Inkora"/></a>
+<a href="https://github.com/irtizah07/inkora"><img src="https://img.shields.io/badge/VIEW-SOURCE-090909?style=for-the-badge&logo=github&logoColor=C0C0C0" alt="Inkora on GitHub"/></a>
+
+</div>
+
+---
+
+## ◇ MORE IN THE WORKSHOP
+
+<div align="center">
+
+<i>New ideas are taking shape. More projects are on the way.</i>
+
+### ⌁ UPCOMING PROJECTS
+
+Exploring new concepts, experimenting with technologies and developing ideas for future releases.
+
+<img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-C0C0C0?style=flat-square&labelColor=090909" alt="In Progress"/>
+
+<a href="https://irtizah07.github.io/irtizah07/"><img src="https://img.shields.io/badge/VISIT-PORTFOLIO-C0C0C0?style=for-the-badge&labelColor=090909" alt="Visit Portfolio"/></a>
+
+<sub>MORE IDEAS. MORE EXPERIMENTS. MORE BUILDS.</sub>
+
+</div>
+
 <h2 align="center">
   <span style="color:#A7D8D8;">⌬ TECHNICAL ARSENAL</span>
 </h2>
