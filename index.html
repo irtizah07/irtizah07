@@ -468,6 +468,71 @@
       .skill-group:hover { transform:none !important; }
     }
 
+
+    /* Scroll-activated technical scenes */
+    .skill-group { isolation:isolate; }
+    .skill-group > :not(.scene-fx) { position:relative; z-index:2; }
+    .scene-fx {
+      position:absolute; z-index:1; right:12px; bottom:8px;
+      width:47%; max-width:235px; height:138px;
+      opacity:0; transform:translate(24px,12px) scale(.82);
+      pointer-events:none; transition:opacity .45s ease,transform .65s cubic-bezier(.2,.8,.2,1);
+    }
+    .scene-fx svg { width:100%; height:100%; overflow:visible; }
+    .scene-fx span {
+      position:absolute; right:5px; bottom:2px; color:var(--rose);
+      font:8px var(--mono); letter-spacing:.12em; opacity:0;
+      transition:opacity .35s .45s;
+    }
+    .skill-group.is-live .scene-fx,
+    .skill-group:hover .scene-fx { opacity:1; transform:translate(0,0) scale(1); }
+    .skill-group.is-live .scene-fx span,
+    .skill-group:hover .scene-fx span { opacity:.8; }
+    .network-fx .cable {
+      fill:none; stroke:var(--rose); stroke-width:3; stroke-linecap:round;
+      stroke-dasharray:9 10; stroke-dashoffset:180;
+      filter:drop-shadow(0 0 4px rgba(31,78,74,.28));
+    }
+    .network-fx .cable-a { stroke-width:4; }
+    .network-fx .cable-b { opacity:.68; stroke-dasharray:4 8; }
+    .network-fx .cable-c { opacity:.4; stroke-width:2; }
+    .network-fx .nodes circle { fill:#F2EDE7; stroke:var(--rose); stroke-width:3; }
+    .skill-group.is-live .network-fx .cable,
+    .skill-group:hover .network-fx .cable { animation:cableFlow 2.4s linear infinite; }
+    .skill-group.is-live .network-fx .cable-b,
+    .skill-group:hover .network-fx .cable-b { animation-delay:-.8s; }
+    .skill-group.is-live .network-fx .cable-c,
+    .skill-group:hover .network-fx .cable-c { animation-delay:-1.5s; }
+    .skill-group.is-live .network-fx .nodes circle,
+    .skill-group:hover .network-fx .nodes circle { animation:nodeBlink 1.5s ease-in-out infinite alternate; }
+    .database-fx { width:43%; max-width:205px; }
+    .database-fx .db-lines {
+      fill:rgba(31,78,74,.08); stroke:var(--rose); stroke-width:2.6;
+      stroke-linejoin:round; filter:drop-shadow(0 5px 3px rgba(31,78,74,.12));
+    }
+    .database-fx .db-pulse {
+      fill:none; stroke:#F2EDE7; stroke-width:3; stroke-linecap:round;
+      stroke-dasharray:7 11; stroke-dashoffset:70; opacity:0;
+    }
+    .skill-group.is-live .database-fx .db-lines,
+    .skill-group:hover .database-fx .db-lines { animation:databaseBreathe 2.6s ease-in-out infinite; }
+    .skill-group.is-live .database-fx .db-pulse,
+    .skill-group:hover .database-fx .db-pulse { opacity:.9; animation:dbScan 1.8s linear infinite; }
+    .skill-group.is-live .database-fx span,
+    .skill-group:hover .database-fx span { opacity:.8; }
+    .skill-group.is-live .skill-icon { animation:iconArrival .7s cubic-bezier(.2,.8,.2,1) both, toolIdle 4s 0.7s ease-in-out infinite; }
+    @keyframes cableFlow { to { stroke-dashoffset:0; } }
+    @keyframes nodeBlink { from { opacity:.45; transform:scale(.8); transform-origin:center; } to { opacity:1; transform:scale(1.25); transform-origin:center; } }
+    @keyframes databaseBreathe { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-5px); } }
+    @keyframes dbScan { to { stroke-dashoffset:-70; } }
+    @keyframes iconArrival { from { transform:translateY(14px) rotate(-22deg) scale(.65); opacity:.3; } to { transform:translateY(0) rotate(-5deg) scale(1); opacity:1; } }
+    @media(max-width:650px) { .scene-fx { width:42%; height:110px; right:8px; bottom:7px; opacity:.65; transform:none; } .scene-fx span { font-size:7px; } }
+    @media(prefers-reduced-motion:reduce) {
+      .scene-fx,.scene-fx span { transition:none !important; }
+      .network-fx .cable,.network-fx .nodes circle,.database-fx .db-lines,.database-fx .db-pulse,.skill-group.is-live .skill-icon { animation:none !important; }
+      .skill-group.is-live .scene-fx { opacity:.7; transform:none; }
+    }
+
   </style>
 </head>
 <body>
@@ -530,12 +595,12 @@
       <div class="section-head reveal"><div><div class="kicker">03 / TECHNICAL ARSENAL</div><h2>Tools I explore.</h2></div><p class="section-note">A living toolkit — some used in projects,<br>others currently being explored.</p></div>
       <div class="workshop-bar"><span>FIELD NOTES / TOOL INVENTORY</span><span class="workshop-status"><i></i> WORKSHOP ACTIVE</span></div>
       <div class="arsenal-grid">
-        <article class="skill-group reveal"><div class="skill-icon">⌘</div><div class="tool-bay">TOOL BAY / 01</div><h3>Languages & Web</h3><div class="skill-list"><span>Python</span><span>JavaScript</span><span>Kotlin</span><span>HTML</span><span>CSS</span></div></article>
-        <article class="skill-group reveal delay1"><div class="skill-icon">▧</div><div class="tool-bay">TOOL BAY / 02</div><h3>Application Development</h3><div class="skill-list"><span>Android</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Vite</span></div></article>
-        <article class="skill-group reveal delay2"><div class="skill-icon">⌁</div><div class="tool-bay">TOOL BAY / 03</div><h3>Backend & Platforms</h3><div class="skill-list"><span>Firebase</span><span>Supabase</span><span>MySQL</span><span>GitHub</span><span>Vercel</span><span>Cloudflare</span></div></article>
-        <article class="skill-group reveal"><div class="skill-icon">⎔</div><div class="tool-bay">TOOL BAY / 04</div><h3>Networking & Systems</h3><div class="skill-list"><span>TCP/IP</span><span>Computer Networks</span><span>Cisco</span><span>Packet Tracer</span><span>Linux</span><span>Windows</span></div></article>
-        <article class="skill-group reveal delay1"><div class="skill-icon">◫</div><div class="tool-bay">TOOL BAY / 05</div><h3>Design & Workflow</h3><div class="skill-list"><span>Figma</span><span>Canva</span><span>Git</span><span>GitHub</span><span>PowerShell</span><span>VS Code</span></div></article>
-        <article class="skill-group reveal delay2"><div class="skill-icon">◎</div><div class="tool-bay">TOOL BAY / 06</div><h3>Current Focus</h3><div class="skill-list"><span>Android Development</span><span>Networking Fundamentals</span><span>Better UI</span><span>Problem Solving</span></div></article>
+        <article class="skill-group reveal"><div class="skill-icon">⟨/⟩</div><div class="tool-bay">TOOL BAY / 01</div><h3>Languages & Web</h3><div class="skill-list"><span>Python</span><span>JavaScript</span><span>Kotlin</span><span>HTML</span><span>CSS</span></div></article>
+        <article class="skill-group reveal delay1"><div class="skill-icon">▤</div><div class="tool-bay">TOOL BAY / 02</div><h3>Application Development</h3><div class="skill-list"><span>Android</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Vite</span></div></article>
+        <article class="skill-group reveal delay2"><div class="scene-fx database-fx" aria-hidden="true"><svg viewBox="0 0 220 150"><g class="db-lines"><path d="M54 34v78c0 15 25 27 56 27s56-12 56-27V34"/><ellipse cx="110" cy="34" rx="56" ry="19"/><path d="M54 60c0 15 25 27 56 27s56-12 56-27M54 86c0 15 25 27 56 27s56-12 56-27"/></g><path class="db-pulse" d="M110 16v111"/></svg><span>SYNC / LIVE</span></div><div class="skill-icon">⛁</div><div class="tool-bay">TOOL BAY / 03</div><h3>Backend & Platforms</h3><div class="skill-list"><span>Firebase</span><span>Supabase</span><span>MySQL</span><span>GitHub</span><span>Vercel</span><span>Cloudflare</span></div></article>
+        <article class="skill-group reveal"><div class="scene-fx network-fx" aria-hidden="true"><svg viewBox="0 0 240 150"><path class="cable cable-a" d="M12 118C55 118 44 30 105 30s42 88 123 88"/><path class="cable cable-b" d="M5 132C74 132 62 58 117 58s45 55 111 55"/><path class="cable cable-c" d="M15 102C62 102 65 12 126 12s44 92 104 92"/><g class="nodes"><circle cx="12" cy="118" r="5"/><circle cx="228" cy="118" r="5"/><circle cx="105" cy="30" r="4"/><circle cx="117" cy="58" r="4"/></g></svg><span>PACKET ROUTE / ACTIVE</span></div><div class="skill-icon">⌘</div><div class="tool-bay">TOOL BAY / 04</div><h3>Networking & Systems</h3><div class="skill-list"><span>TCP/IP</span><span>Computer Networks</span><span>Cisco</span><span>Packet Tracer</span><span>Linux</span><span>Windows</span></div></article>
+        <article class="skill-group reveal delay1"><div class="skill-icon">◈</div><div class="tool-bay">TOOL BAY / 05</div><h3>Design & Workflow</h3><div class="skill-list"><span>Figma</span><span>Canva</span><span>Git</span><span>GitHub</span><span>PowerShell</span><span>VS Code</span></div></article>
+        <article class="skill-group reveal delay2"><div class="skill-icon">⟳</div><div class="tool-bay">TOOL BAY / 06</div><h3>Current Focus</h3><div class="skill-list"><span>Android Development</span><span>Networking Fundamentals</span><span>Better UI</span><span>Problem Solving</span></div></article>
       </div>
       <div class="skill-foot">TOOLS ARE PART OF THE JOURNEY — CURIOSITY IS THE ENGINE.</div>
     </div></section>
@@ -584,6 +649,21 @@
       document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     } else {
       document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    }
+
+    const technicalScenes = document.querySelectorAll('#arsenal .skill-group');
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      const sceneObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-live');
+            sceneObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: .42, rootMargin: '0px 0px -8% 0px' });
+      technicalScenes.forEach(card => sceneObserver.observe(card));
+    } else {
+      technicalScenes.forEach(card => card.classList.add('is-live'));
     }
     const menu = document.getElementById('menu');
     const links = document.getElementById('navlinks');
