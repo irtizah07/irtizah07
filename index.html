@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F8F4FF">
+  <meta name="theme-color" content="#0B0A0B">
   <meta name="description" content="IRTIZAH07 — student, developer and curious builder. Explore selected projects, technical interests and the journey behind the work.">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="dark">
   <title>IRTIZAH07 — Student · Developer · Builder</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,6 +171,83 @@
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+    /* Midnight rose theme */
+    :root {
+      --white: #0B0A0B;
+      --magnolia: #111011;
+      --blush: #171315;
+      --petal: #24191D;
+      --rose-mist: #53363D;
+      --rose: #D28A96;
+      --ink: #F5EEF0;
+      --muted: #B8AAAE;
+      --line: rgba(210,138,150,.22);
+      --shadow: 0 18px 48px rgba(0,0,0,.28);
+    }
+    body { background: var(--white); color: var(--ink); }
+    .topbar { background: rgba(11,10,11,.86); }
+    .topbar.scrolled { box-shadow: 0 8px 28px rgba(0,0,0,.28); }
+    .navlinks a { color: #C2B6B9; }
+    .navlinks .nav-cta { color: var(--rose); border-color: var(--rose-mist); }
+    .navlinks .nav-cta:hover { color: #100D0E; background: var(--rose); }
+    .menu { background: var(--blush); color: var(--ink); }
+    .hero { background: var(--magnolia); }
+    .hero::before { background: linear-gradient(115deg, rgba(11,10,11,.94), rgba(17,16,17,.88)); }
+    .hero-video { opacity: .19; filter: grayscale(1) brightness(.62) contrast(1.05); }
+    .hero-shade { background: linear-gradient(90deg, rgba(11,10,11,.91), rgba(11,10,11,.76) 58%, rgba(17,16,17,.84)); }
+    .hero-sub { color: #C8BFC2; }
+    .hero-copy, .about-text, .project p, .journey p, .thanks p, .contact p { color: #B8AAAE; }
+    .visual-caption, .section-note, .project-top, .section-foot, .skill-foot { color: #A99BA0; }
+    .ticker { background: #0D0C0D; }
+    .ticker span { color: #B8AAAE; }
+    section { border-bottom-color: rgba(210,138,150,.13); }
+    .fact, .project, .skill-group, .journey article, .contact-links a { background: #151214; box-shadow: var(--shadow); }
+    .project:hover { box-shadow: 0 22px 48px rgba(0,0,0,.38); }
+    .fact small, .tag, .skill-list span { color: #C4B7BB; }
+    .tag, .skill-list span { background: #21191C; border-color: rgba(210,138,150,.25); }
+    .thanks { background: #171315; box-shadow: var(--shadow); }
+    .thanks .quote { color: var(--ink); }
+    .contact-links a { color: var(--ink); }
+    .contact-links a:hover { background: #24191D; }
+    footer { background: #080708; color: #A99BA0; }
+    .logo-frame { box-shadow: 0 26px 70px rgba(0,0,0,.5), 0 0 0 13px rgba(255,255,255,.035), 0 0 0 14px rgba(210,138,150,.35); }
+
+    /* Animated navigation tabs */
+    .navlinks a:not(.nav-cta) {
+      position: relative;
+      padding: 12px 2px;
+      transition: color .25s ease, transform .25s ease;
+    }
+    .navlinks a:not(.nav-cta)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 3px;
+      height: 2px;
+      border-radius: 99px;
+      background: var(--rose);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .3s cubic-bezier(.2,.8,.2,1);
+    }
+    .navlinks a:not(.nav-cta):hover { color: #F7DCE1; transform: translateY(-2px); }
+    .navlinks a:not(.nav-cta):hover::after,
+    .navlinks a:not(.nav-cta)[aria-current="page"]::after { transform: scaleX(1); }
+    .navlinks a[aria-current="page"] { color: var(--rose); }
+    .navlinks .nav-cta { position: relative; overflow: hidden; transition: color .25s, background .25s, border-color .25s, transform .25s, box-shadow .25s; }
+    .navlinks .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(210,138,150,.2); }
+    .navlinks .nav-cta::after { content: "↗"; display: inline-block; margin-left: 7px; transition: transform .25s; }
+    .navlinks .nav-cta:hover::after { transform: translate(3px,-3px); }
+    @media (max-width: 650px) {
+      .navlinks { background: rgba(13,12,13,.98); }
+      .navlinks a:not(.nav-cta) { padding: 5px 0 9px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .navlinks a, .navlinks a::after, .navlinks .nav-cta::after { transition: none !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -294,6 +371,26 @@
       menu.setAttribute('aria-expanded', String(open));
       menu.setAttribute('aria-label', open ? 'Close navigation' : 'Toggle navigation');
     });
+
+    const navAnchors = [...document.querySelectorAll('.navlinks a[href^="#"]')];
+    const navSections = navAnchors
+      .map(link => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+    if ('IntersectionObserver' in window) {
+      const navObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          navAnchors.forEach(link => {
+            if (link.getAttribute('href') === '#' + entry.target.id) {
+              link.setAttribute('aria-current', 'page');
+            } else {
+              link.removeAttribute('aria-current');
+            }
+          });
+        });
+      }, { rootMargin: '-28% 0px -62% 0px', threshold: 0 });
+      navSections.forEach(section => navObserver.observe(section));
+    }
     links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
       links.classList.remove('open');
       menu.setAttribute('aria-expanded', 'false');
