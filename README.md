@@ -35,10 +35,7 @@ STUDENT · DEVELOPER · ASPIRING NETWORK ENGINEER
 </h2>
  
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1800&pause=900&color=C8A2F5&center=true&vCenter=true&width=650&lines=CURIOUS+BY+NATURE.;BUILDER+BY+CHOICE.;ALWAYS+EXPLORING+WHAT'S+NEXT." 
-  alt="Animated introduction" />
-</p>
+
 
 
 <p align="center">
@@ -49,12 +46,6 @@ I'm **Irtizah** — a student and developer interested in the engineering behind
 
 I enjoy turning ideas into real projects, experimenting with new technologies, and building things that are genuinely useful. For me, development isn't just about writing code — it's about thinking, solving problems, and constantly discovering what's possible.
 
-<b>⧉ AREAS OF INTEREST</b>
-
-- `01` **Development** — Python, web technologies & Android.
-- `02` **Networking** — Infrastructure, computer networks & connectivity.
-- `03` **Projects** — Practical tools, digital products & thoughtful design.
-- `04` **Growth** — Learning through experimentation and building.
 
 <p align="center">
   <strong>THINK DEEPER. BUILD BETTER. KEEP MOVING.</strong>
@@ -189,25 +180,7 @@ Exploring new concepts, experimenting with technologies and developing ideas for
 
 
 
-<h2 align="center"><img src="https://cdn.simpleicons.org/github/C0C0C0" width="18" alt="GitHub" /> GITHUB</h2>
 
-<p align="center">
-  <strong>Explore my GitHub</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/irtizah07?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-C8A2F5?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-  <a href="https://github.com/irtizah07?tab=overview">
-    <img src="https://img.shields.io/badge/CONTRIBUTIONS-E8B6C8?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-  <a href="https://github.com/irtizah07/Studly">
-    <img src="https://img.shields.io/badge/STUDLY-A7D8D8?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-</p>
-
-<h2 align="center">
   <span style="color:#E8B6C8;">✧ ACKNOWLEDGEMENTS</span>
 </h2>
 
@@ -363,6 +336,25 @@ Exploring new concepts, experimenting with technologies and developing ideas for
     </td>
   </tr>
 </table>
+<h2 align="center"><img src="https://cdn.simpleicons.org/github/C0C0C0" width="18" alt="GitHub" /> GITHUB</h2>
+
+<p align="center">
+  <strong>Explore my GitHub</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/irtizah07?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-C8A2F5?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+  <a href="https://github.com/irtizah07?tab=overview">
+    <img src="https://img.shields.io/badge/CONTRIBUTIONS-E8B6C8?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+  <a href="https://github.com/irtizah07/Studly">
+    <img src="https://img.shields.io/badge/STUDLY-A7D8D8?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
+
+<h2 align="center">
 
 <p align="center">
   <strong>© 2026 IRTIZAH07™</strong>
