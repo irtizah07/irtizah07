@@ -366,11 +366,11 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 q('[data-r],.rv,.tl,.net').forEach(e=>io.observe(e));
 const lv=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('live',e.isIntersecting)),{threshold:.2});
 q('.card').forEach(c=>lv.observe(c));
-const links=q('.nl a'),sec=links.map(a=>document.querySelector(a.hash));
+const links=q('.nl a'),sec=links.map(a=>a.hash?document.querySelector(a.hash):null).filter(Boolean);
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
 sec.forEach(s=>s&&so.observe(s));
 const nav=document.getElementById('nav'),bg=document.getElementById('bg');
-bg.onclick=()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+bg.addEventListener('click',()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',String(o));bg.setAttribute('aria-label',o?'Close menu':'Open menu')});
 links.forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');bg.setAttribute('aria-expanded',false)}));
 const ps=q('[data-p]');if(!rm&&matchMedia('(min-width:900px)').matches){let t=0;addEventListener('scroll',()=>{if(t)return;t=requestAnimationFrame(()=>{t=0;const y=scrollY;if(y<innerHeight*1.2)ps.forEach(e=>e.style.transform=`translate3d(0,${y*e.dataset.p}px,0)`)})},{passive:true})}
 })();
