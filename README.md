@@ -95,14 +95,22 @@ Thank you for the guidance, patience, and wisdom that continue to shape the way 
 
 ---
 
+
 ## ◈ CONNECT
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40irtizah.4-C0C0C0?style=for-the-badge&logo=instagram&logoColor=black&labelColor=090909)](https://instagram.com/irtizah.4)
-[![Email](https://img.shields.io/badge/Email-irtizah713%40gmail.com-C0C0C0?style=for-the-badge&logo=gmail&logoColor=black&labelColor=090909)](mailto:irtizah713@gmail.com)
+<a href="https://instagram.com/irtizah.4">
+  <img src="https://img.shields.io/badge/INSTAGRAM-%40irtizah.4-C0C0C0?style=for-the-badge&logo=instagram&logoColor=white&labelColor=090909" alt="Instagram" />
+</a>
 
-[![Portfolio](https://img.shields.io/badge/VISIT-MY_WEBSITE-C0C0C0?style=for-the-badge&labelColor=090909)](https://irtizah07.github.io/irtizah07/)
+<a href="mailto:irtizah713@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-irtizah713%40gmail.com-C0C0C0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=090909" alt="Email" />
+</a>
+
+<a href="https://irtizah07.github.io/irtizah07/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-VISIT_WEBSITE-C0C0C0?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=090909" alt="Portfolio" />
+</a>
 
 </div>
 
