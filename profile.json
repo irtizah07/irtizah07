@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "login": "irtizah07",
+  "seed": "#4285F4",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "irtizah07",
+    "subtitle": "Innovating through code and creativity.",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "kashmir"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer — Building apps, websites & digital experiences."
+      },
+      {
+        "icon": "format_paint",
+        "label": "Designer — Creating modern, futuristic & intuitive UI/UX."
+      },
+      {
+        "icon": "biotech",
+        "label": "Tech Enthusiast — Exploring AI, networking & emerging technologies. "
+      },
+      {
+        "icon": "android",
+        "label": "Android Developer — Creating Android applications."
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "javascript"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          }
+        ]
+      },
+      {
+        "title": "Development",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "tailwind CSS"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "node.js"
+          },
+          {
+            "icon": "brand:vite",
+            "label": "Vite"
+          },
+          {
+            "icon": "brand:android",
+            "label": "Android"
+          }
+        ]
+      },
+      {
+        "title": "Backend & Platforms",
+        "items": [
+          {
+            "icon": "brand:firebase",
+            "label": "Firebase"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercel"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
+          }
+        ]
+      },
+      {
+        "title": "Networking & Systems",
+        "items": [
+          {
+            "icon": "brand:cisco",
+            "label": "Cisco"
+          },
+          {
+            "icon": "brand:cisco",
+            "label": "Computer Networking"
+          },
+          {
+            "icon": "brand:cisco",
+            "label": "TCP/IP"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:cisco",
+            "label": "Packet Tracer"
+          }
+        ]
+      },
+      {
+        "title": "Design & Tools",
+        "items": [
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "Github"
+          },
+          {
+            "icon": "brand:shell",
+            "label": "Power shell"
+          },
+          {
+            "icon": "brand:androidstudio",
+            "label": "Android Studio"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [
+      "tiny-weather",
+      "echo-bot",
+      "dotfiles",
+      "pixel-garden",
+      "Studly",
+      "pinora"
+    ],
+    "overrides": {
+      "pixel-garden": {
+        "shape": "pill"
+      },
+      "tiny-weather": {
+        "icon": "book_2"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "",
+    "followers": "",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/irtizah.4/"
+      },
+      {
+        "icon": "brand:refinedgithub",
+        "url": "https://github.com/irtizah07"
+      },
+      {
+        "icon": "language",
+        "url": "https://irtizah07.github.io/irtizah07/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "outlined",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://irtizah07.github.io/irtizah07/",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/irtizah07?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
