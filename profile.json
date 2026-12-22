@@ -17,7 +17,9 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "projects"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "irtizah07",
