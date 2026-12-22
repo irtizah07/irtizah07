@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/irtizah07/Studly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-studly-dark.svg"><img src="assets/project-studly-light.svg" width="49%" alt="Studly"></picture></a>&nbsp;<a href="https://github.com/irtizah07/irtizah07"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-irtizah07-dark.svg"><img src="assets/project-irtizah07-light.svg" width="49%" alt="irtizah07"></picture></a>
-
-<a href="https://github.com/irtizah07/Coinwise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-coinwise-dark.svg"><img src="assets/project-coinwise-light.svg" width="49%" alt="Coinwise"></picture></a>&nbsp;<a href="https://github.com/irtizah07/inkora"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-inkora-dark.svg"><img src="assets/project-inkora-light.svg" width="49%" alt="inkora"></picture></a>
+<a href="https://github.com/irtizah07/irtizah07"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-irtizah07-dark.svg"><img src="assets/project-irtizah07-light.svg" width="49%" alt="irtizah07"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

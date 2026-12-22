@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="13" fill="#111111"/>
-  <path d="M7 7h50v50H7z" fill="none" stroke="#E7C6AE" stroke-opacity=".22" stroke-width="1.5"/>
-  <text x="31.5" y="47" text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif" font-size="43"
-        font-weight="900" letter-spacing="-4.5" fill="#F2EDE7">07</text>
-  <path d="M8 52.5h48" stroke="#C99578" stroke-width="3" stroke-linecap="round"/>
-</svg>

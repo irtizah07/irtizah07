@@ -1,0 +1,188 @@
+{
+ "key": "4fb7a98f",
+ "stars": 17,
+ "contributions": 248,
+ "repos": 5,
+ "followers": 6,
+ "languages": [
+  [
+   "Kotlin",
+   2084903
+  ],
+  [
+   "HTML",
+   617446
+  ],
+  [
+   "JavaScript",
+   12469
+  ],
+  [
+   "TypeScript",
+   11422
+  ],
+  [
+   "Python",
+   34
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 35,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 31,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 20,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 24,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 39,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 22,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 6
+ },
+ "pins": [
+  {
+   "name": "irtizah07",
+   "url": "https://github.com/irtizah07/irtizah07",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "HTML",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Studly",
+   "url": "https://github.com/irtizah07/Studly",
+   "text": "SyllabyTrackly — A premium, all-in-one student productivity platform featuring syllabus tracking, task management, notes, Pomodoro focus sessions, study analytics, gamification, online study rooms, and a dedicated admin dashboard. Built to help students organize, focus, track progress, and achieve more.",
+   "fork": false,
+   "stars": 7,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "inkora",
+   "url": "https://github.com/irtizah07/inkora",
+   "text": "A modern, minimal note-taking application featuring smart organisation, customisable threads, pinned notes, and an infinite detective board for connecting ideas. Built for clarity, creativity, and productivity.",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Coinwise",
+   "url": "https://github.com/irtizah07/Coinwise",
+   "text": "A modern personal finance and expense tracking app to manage expenses, track budgets, monitor savings, and visualize financial insights — with privacy-focused offline storage directly on your device.",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "irtizah07",
+   "url": "https://github.com/irtizah07/irtizah07",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "pinora",
+   "url": "https://github.com/irtizah07/pinora",
+   "text": "Pinora is a modern geotagging camera app that captures photos with GPS coordinates, location names, date, and time.",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  }
+ ]
+}
