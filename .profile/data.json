@@ -1,5 +1,5 @@
 {
- "key": "c20670db",
+ "key": "eb858cba",
  "stars": 17,
  "contributions": 256,
  "repos": 5,
@@ -125,9 +125,13 @@
    {
     "c": 2,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
