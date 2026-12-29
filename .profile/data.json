@@ -1,5 +1,5 @@
 {
- "key": "c5520953",
+ "key": "eed12532",
  "stars": 17,
  "contributions": 256,
  "repos": 5,
@@ -110,9 +110,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
